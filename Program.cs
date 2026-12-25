@@ -17,6 +17,15 @@ internal class Program
         }
         #endregion
 
+        #region Question 2
+        // Add an internal int copiesInStock = 5; field to Book. Print it from Main. Does it
+        // compile? Why?
+        {
+            var book = new Book();
+            Console.WriteLine($"book.copiesInStock = {book.copiesInStock} (internal, same assembly, compiles)");
+        }
+        #endregion
+
 
     }
 }
