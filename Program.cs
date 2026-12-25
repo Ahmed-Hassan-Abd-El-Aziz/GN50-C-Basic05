@@ -75,6 +75,17 @@ internal class Program
             Console.WriteLine($"\"{genreText}\" -> {genre}");
         }
         #endregion
+        #region Question 9
+        // Given string genreText = "Mystery"; (not a valid Genre value), use Enum.TryParse() to
+        // attempt the conversion. Print "Unknown genre" if it fails.
+        {
+            string genreText = "Mystery";
+            if (Enum.TryParse<Genre>(genreText, out Genre genre))
+                Console.WriteLine($"\"{genreText}\" -> {genre}");
+            else
+                Console.WriteLine("Unknown genre");
+        }
+        #endregion
 
 
 
