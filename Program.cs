@@ -35,6 +35,16 @@ internal class Program
         }
         #endregion
 
+        #region Question 4
+        // Declare an enum Genre { Fiction, NonFiction, Science }. Add a Genre property to Book,
+        // assign it Genre.Science, and print it.
+        {
+            var book = new Book();
+            book.Genre = Genre.Science;
+            Console.WriteLine($"book.Genre = {book.Genre}");
+        }
+        #endregion
+
 
     }
 }
