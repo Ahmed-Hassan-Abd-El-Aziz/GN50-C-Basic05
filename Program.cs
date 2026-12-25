@@ -24,6 +24,14 @@ internal class Program
             Console.WriteLine($"book.copiesInStock = {book.copiesInStock} (internal, same assembly, compiles)");
         }
         #endregion
+        #region Question 3
+        // Add a public string Title; field to Book. Set it and print it from Main.
+        {
+            var book = new Book();
+            book.Title = "Clean Code";
+            Console.WriteLine($"book.Title = {book.Title}");
+        }
+        #endregion
 
 
 
