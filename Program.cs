@@ -73,6 +73,16 @@ internal class Program
         }
         #endregion
 
+        #region Question 8
+        // Given string genreText = "Science";, convert it into a Genre value using Enum.Parse() and
+        // print the result.
+        {
+            string genreText = "Science";
+            Genre genre = Enum.Parse<Genre>(genreText);
+            Console.WriteLine($"\"{genreText}\" -> {genre}");
+        }
+        #endregion
+
 
     }
 }
